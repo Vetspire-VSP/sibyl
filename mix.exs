@@ -27,8 +27,8 @@ defmodule Sibyl.MixProject do
       name: "Sibyl",
       package: package(),
       description: description(),
-      source_url: "https://github.com/vetspire/sibyl",
-      homepage_url: "https://github.com/vetspire/sibyl",
+      source_url: "https://github.com/Vetspire-VSP/sibyl",
+      homepage_url: "https://github.com/Vetspire-VSP/sibyl",
       docs: [
         main: "Sibyl"
       ]
@@ -53,7 +53,7 @@ defmodule Sibyl.MixProject do
   defp package() do
     [
       licenses: ["MIT"],
-      links: %{"GitHub" => "https://github.com/vetspire/sibyl"}
+      links: %{"GitHub" => "https://github.com/Vetspire-VSP/sibyl"}
     ]
   end
 
