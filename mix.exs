@@ -66,7 +66,7 @@ defmodule Sibyl.MixProject do
       {:opentelemetry_api, "~> 1.1"},
       {:opentelemetry_exporter, "~> 1.1"},
       {:opentelemetry_telemetry, "~> 1.0"},
-      {:opentelemetry_process_propagator, "~> 0.1.0 or ~> 0.2.0"},
+      {:opentelemetry_process_propagator, "~> 0.1.0 or ~> 0.2.0 or ~> 0.3.0"},
       {:telemetry, "~> 1.0"},
 
       # Runtime dependencies for tests / linting
